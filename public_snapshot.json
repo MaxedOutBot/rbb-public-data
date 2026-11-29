@@ -1,11 +1,11 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "f41314d82faeffa0",
-  "generated_at_utc": "2026-11-29T13:14:06.550126+00:00",
+  "version": "c1e148725e203c11",
+  "generated_at_utc": "2026-11-29T15:21:08.337991+00:00",
   "rows": 318,
   "record": "194 - 124",
-  "record_sha256": "f41314d82faeffa0ef2f3f9c95afa0fdf4f8ce0a81efdffa08e4778fdeda78fa",
-  "last10_sha256": "f2704e2210a2cbc02a1d334a2da2d58580393affce0b299f42e30501dd0f1dab",
+  "record_sha256": "c1e148725e203c11e9d8d54a5a6995391f7421a1cd4f6d69909de2ef030751af",
+  "last10_sha256": "5f9a3d70bf1fddbbe1268fca3c80bc8781971fa8afe1c8fdec656468157e7237",
   "last10": "3-7",
   "newest": {
     "date": "11-28-26",
