@@ -1,16 +1,16 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "0f9a2ef97fa13200",
-  "generated_at_utc": "2026-11-29T06:43:16.585533+00:00",
-  "rows": 317,
-  "record": "194 - 123",
-  "record_sha256": "0f9a2ef97fa13200d893d910c568ec3cbea1fbbca2be2a0baac25f6c2f9b114b",
-  "last10_sha256": "c8c620ca94ce6984e431d6449e5f4aa5e500cb95133a509c17ddadf0c2a893be",
+  "version": "f41314d82faeffa0",
+  "generated_at_utc": "2026-11-29T06:53:07.155076+00:00",
+  "rows": 318,
+  "record": "194 - 124",
+  "record_sha256": "f41314d82faeffa0ef2f3f9c95afa0fdf4f8ce0a81efdffa08e4778fdeda78fa",
+  "last10_sha256": "f2704e2210a2cbc02a1d334a2da2d58580393affce0b299f42e30501dd0f1dab",
   "last10": "3-7",
   "newest": {
-    "date": "11-24-26",
-    "bet": "NCAAM Samford +430",
-    "result": "W"
+    "date": "11-28-26",
+    "bet": "NCAAF Fresno State -1.5",
+    "result": "L"
   },
   "derived_from": [
     "public_track_record.json",
