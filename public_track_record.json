@@ -3168,5 +3168,15 @@
     "profit_units": null,
     "sport": null,
     "provenance": "LEGACY_GOOGLE_SHEET"
+  },
+  {
+    "date": "11-28-26",
+    "bet": "NCAAF Fresno State -1.5",
+    "result": "L",
+    "all_time_record": null,
+    "price": null,
+    "profit_units": null,
+    "sport": null,
+    "provenance": "LEGACY_GOOGLE_SHEET"
   }
 ]
