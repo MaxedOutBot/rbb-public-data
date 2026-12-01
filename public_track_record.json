@@ -3178,5 +3178,15 @@
     "profit_units": null,
     "sport": null,
     "provenance": "LEGACY_GOOGLE_SHEET"
+  },
+  {
+    "date": "11-30-26",
+    "bet": "NFL Carolina Panthers ML +160",
+    "result": "W",
+    "all_time_record": "195 - 124",
+    "price": null,
+    "profit_units": null,
+    "sport": null,
+    "provenance": "LEGACY_GOOGLE_SHEET"
   }
 ]
