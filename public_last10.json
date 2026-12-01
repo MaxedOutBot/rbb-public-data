@@ -4,99 +4,139 @@
     "bet": "NBA Houston Rockets -130",
     "result": "L",
     "all_time_record": "191 - 119",
-    "price": null,
-    "profit_units": null,
+    "publication_id": "b4ec97e245f0e4bc0972",
+    "price": "-130",
+    "profit_units": -0.5,
     "sport": null,
-    "provenance": "LEGACY_GOOGLE_SHEET"
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": 0.5,
+    "stake_provenance": "HISTORICAL_RECOVERED:cc9538ba28b5"
   },
   {
     "date": "11-17-26",
     "bet": "NCAAM Indiana Hoosiers ML -126",
     "result": "W",
     "all_time_record": "192 - 119",
+    "publication_id": null,
     "price": null,
     "profit_units": null,
     "sport": null,
-    "provenance": "LEGACY_GOOGLE_SHEET"
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null
   },
   {
     "date": "11-18-26",
     "bet": "NCAAM Arizona Wildcats ML -166 vs Connecticut",
     "result": "W",
     "all_time_record": "193 - 119",
+    "publication_id": "OWN-20261118-ARIZ-UCONN-ML-166",
     "price": null,
     "profit_units": null,
     "sport": null,
-    "provenance": "LEGACY_GOOGLE_SHEET"
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null
   },
   {
     "date": "11-19-26",
     "bet": "NCAAF Temple Owls ML -142 vs Rice",
     "result": "L",
     "all_time_record": "193 - 120",
+    "publication_id": "OWN-20261119-TEMPLE-RICE-ML-142",
     "price": null,
     "profit_units": null,
     "sport": null,
-    "provenance": "LEGACY_GOOGLE_SHEET"
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null
   },
   {
     "date": "11-21-26",
     "bet": "NCAAF UNLV Rebels -6.5 at San Jose State",
     "result": "L",
     "all_time_record": "193 - 121",
+    "publication_id": "OWN-20261121-UNLV-SJSU-SP-6.5",
     "price": null,
     "profit_units": null,
     "sport": null,
-    "provenance": "LEGACY_GOOGLE_SHEET"
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null
   },
   {
     "date": "11-22-26",
     "bet": "NCAAM Canisius -152",
     "result": "L",
     "all_time_record": "193 - 122",
-    "price": null,
+    "publication_id": "fe89b46d598567a0a489",
+    "price": "-152",
     "profit_units": null,
     "sport": null,
-    "provenance": "LEGACY_GOOGLE_SHEET"
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null
   },
   {
     "date": "11-23-26",
     "bet": "NCAAM UC San Diego ML -132",
     "result": "L",
     "all_time_record": "193 - 123",
+    "publication_id": "06de7560aabcfe5094bf",
     "price": null,
     "profit_units": null,
     "sport": null,
-    "provenance": "LEGACY_GOOGLE_SHEET"
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null
   },
   {
     "date": "11-24-26",
     "bet": "NCAAM Samford +430",
     "result": "W",
     "all_time_record": "194 - 123",
-    "price": null,
+    "publication_id": "ef598c92290d4fcd96fe",
+    "price": "430",
     "profit_units": null,
     "sport": null,
-    "provenance": "LEGACY_GOOGLE_SHEET"
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null
   },
   {
     "date": "11-28-26",
     "bet": "NCAAF Fresno State -1.5",
     "result": "L",
     "all_time_record": "194 - 124",
+    "publication_id": null,
     "price": null,
     "profit_units": null,
     "sport": null,
-    "provenance": "LEGACY_GOOGLE_SHEET"
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null
   },
   {
     "date": "11-30-26",
     "bet": "NFL Carolina Panthers ML +160",
     "result": "W",
     "all_time_record": "195 - 124",
+    "publication_id": null,
     "price": null,
     "profit_units": null,
     "sport": null,
-    "provenance": "LEGACY_GOOGLE_SHEET"
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null
   }
 ]
