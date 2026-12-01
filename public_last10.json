@@ -7,11 +7,12 @@
     "publication_id": "b4ec97e245f0e4bc0972",
     "price": "-130",
     "profit_units": -0.5,
-    "sport": null,
+    "sport": "NBA",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": 0.5,
-    "stake_provenance": "HISTORICAL_RECOVERED:cc9538ba28b5"
+    "stake_provenance": "HISTORICAL_RECOVERED:cc9538ba28b5",
+    "sport_source": "PUBLICATION_EVENT"
   },
   {
     "date": "11-17-26",
@@ -21,11 +22,12 @@
     "publication_id": null,
     "price": null,
     "profit_units": null,
-    "sport": null,
+    "sport": "NCAAB",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
-    "stake_provenance": null
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
     "date": "11-18-26",
@@ -35,11 +37,12 @@
     "publication_id": "OWN-20261118-ARIZ-UCONN-ML-166",
     "price": null,
     "profit_units": null,
-    "sport": null,
+    "sport": "NCAAB",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
-    "stake_provenance": null
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
     "date": "11-19-26",
@@ -49,11 +52,12 @@
     "publication_id": "OWN-20261119-TEMPLE-RICE-ML-142",
     "price": null,
     "profit_units": null,
-    "sport": null,
+    "sport": "NCAAF",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
-    "stake_provenance": null
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
     "date": "11-21-26",
@@ -63,11 +67,12 @@
     "publication_id": "OWN-20261121-UNLV-SJSU-SP-6.5",
     "price": null,
     "profit_units": null,
-    "sport": null,
+    "sport": "NCAAF",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
-    "stake_provenance": null
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
     "date": "11-22-26",
@@ -77,11 +82,12 @@
     "publication_id": "fe89b46d598567a0a489",
     "price": "-152",
     "profit_units": null,
-    "sport": null,
+    "sport": "NCAAB",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
-    "stake_provenance": null
+    "stake_provenance": null,
+    "sport_source": "PUBLICATION_EVENT"
   },
   {
     "date": "11-23-26",
@@ -91,11 +97,12 @@
     "publication_id": "06de7560aabcfe5094bf",
     "price": null,
     "profit_units": null,
-    "sport": null,
+    "sport": "NCAAB",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
-    "stake_provenance": null
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
     "date": "11-24-26",
@@ -105,11 +112,12 @@
     "publication_id": "ef598c92290d4fcd96fe",
     "price": "430",
     "profit_units": null,
-    "sport": null,
+    "sport": "NCAAB",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
-    "stake_provenance": null
+    "stake_provenance": null,
+    "sport_source": "PUBLICATION_EVENT"
   },
   {
     "date": "11-28-26",
@@ -119,11 +127,12 @@
     "publication_id": null,
     "price": null,
     "profit_units": null,
-    "sport": null,
+    "sport": "NCAAF",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
-    "stake_provenance": null
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
     "date": "11-30-26",
@@ -133,10 +142,11 @@
     "publication_id": null,
     "price": null,
     "profit_units": null,
-    "sport": null,
+    "sport": "NFL",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
-    "stake_provenance": null
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   }
 ]
