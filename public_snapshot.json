@@ -1,16 +1,16 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "c1e148725e203c11",
-  "generated_at_utc": "2026-12-01T04:01:55.130387+00:00",
-  "rows": 318,
-  "record": "194 - 124",
-  "record_sha256": "c1e148725e203c11e9d8d54a5a6995391f7421a1cd4f6d69909de2ef030751af",
-  "last10_sha256": "5f9a3d70bf1fddbbe1268fca3c80bc8781971fa8afe1c8fdec656468157e7237",
-  "last10": "3-7",
+  "version": "91d928de282b7141",
+  "generated_at_utc": "2026-12-01T04:32:19.819721+00:00",
+  "rows": 319,
+  "record": "195 - 124",
+  "record_sha256": "91d928de282b714193fe58cae2a25753bee6ee37e9c8b038708dd9ae22dbabb2",
+  "last10_sha256": "30dc50b4868a641419d1a8789e9d2a5db393907921dbdbb8aa66932609d7a62c",
+  "last10": "4-6",
   "newest": {
-    "date": "11-28-26",
-    "bet": "NCAAF Fresno State -1.5",
-    "result": "L"
+    "date": "11-30-26",
+    "bet": "NFL Carolina Panthers ML +160",
+    "result": "W"
   },
   "derived_from": [
     "public_track_record.json",
