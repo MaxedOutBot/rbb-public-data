@@ -1,16 +1,21 @@
 {
-  "date": "2026-11-30",
-  "last_updated": "November 30, 2026 10:16 PM PT",
+  "date": "2026-12-01",
+  "last_updated": "December 01, 2026 12:41 AM PT",
   "premium_picks_count": 0,
-  "no_games_today": true,
+  "no_games_today": false,
   "free_pick": null,
-  "evaluation_status": "NO_REMAINING_GAMES",
+  "evaluation_status": "PARTIAL_DATA",
   "evaluation_coverage": {
-    "eligible_games": 0,
-    "evaluated_games": 0,
-    "unevaluated_games": 0,
-    "unevaluated_by_sport": {},
-    "unevaluated_reasons": {},
-    "started_games_excluded": 29
+    "eligible_games": 83,
+    "evaluated_games": 65,
+    "unevaluated_games": 18,
+    "unevaluated_by_sport": {
+      "NCAAB": 18
+    },
+    "unevaluated_reasons": {
+      "ODDS_UNAVAILABLE": 17,
+      "AWAITING_RELEASE_WINDOW": 1
+    },
+    "started_games_excluded": 0
   }
 }
