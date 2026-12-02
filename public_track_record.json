@@ -4783,5 +4783,20 @@
     "stake_units": null,
     "stake_provenance": null,
     "sport_source": "SHEET_LEAGUE_PREFIX"
+  },
+  {
+    "date": "12-01-26",
+    "bet": "NBA Utah Jazz +4.5 at Golden State Warriors",
+    "result": "W",
+    "all_time_record": "196 - 124",
+    "publication_id": null,
+    "price": null,
+    "profit_units": null,
+    "sport": "NBA",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   }
 ]
