@@ -1,20 +1,5 @@
 [
   {
-    "date": "11-16-26",
-    "bet": "NBA Houston Rockets -130",
-    "result": "L",
-    "all_time_record": "191 - 119",
-    "publication_id": "b4ec97e245f0e4bc0972",
-    "price": "-130",
-    "profit_units": -0.5,
-    "sport": "NBA",
-    "provenance": "LEGACY_GOOGLE_SHEET",
-    "stars": null,
-    "stake_units": 0.5,
-    "stake_provenance": "HISTORICAL_RECOVERED:cc9538ba28b5",
-    "sport_source": "PUBLICATION_EVENT"
-  },
-  {
     "date": "11-17-26",
     "bet": "NCAAM Indiana Hoosiers ML -126",
     "result": "W",
@@ -143,6 +128,21 @@
     "price": null,
     "profit_units": null,
     "sport": "NFL",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
+  },
+  {
+    "date": "12-01-26",
+    "bet": "NBA Utah Jazz +4.5 at Golden State Warriors",
+    "result": "W",
+    "all_time_record": "196 - 124",
+    "publication_id": null,
+    "price": null,
+    "profit_units": null,
+    "sport": "NBA",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
