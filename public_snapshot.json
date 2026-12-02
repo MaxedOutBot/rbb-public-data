@@ -1,15 +1,15 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "48eed7d213668039",
-  "generated_at_utc": "2026-12-02T05:31:52.035701+00:00",
-  "rows": 319,
-  "record": "195 - 124",
-  "record_sha256": "48eed7d2136680398eaf49b15e6c601a6c0c17e15d5bf4ccd698c3506f4440d1",
-  "last10_sha256": "62c688040b34ca6b80b912167bddf2bc05590c11094adec900203df214357a6d",
-  "last10": "4-6",
+  "version": "ed43c98313ada643",
+  "generated_at_utc": "2026-12-02T06:02:17.281954+00:00",
+  "rows": 320,
+  "record": "196 - 124",
+  "record_sha256": "ed43c98313ada643e4af35c486619b7585f0db2bad245571edd57b7d14753920",
+  "last10_sha256": "483dd3356a30e34f6aa3c0a50605a3d5182f4217b39cc1de4387233359178f0e",
+  "last10": "5-5",
   "newest": {
-    "date": "11-30-26",
-    "bet": "NFL Carolina Panthers ML +160",
+    "date": "12-01-26",
+    "bet": "NBA Utah Jazz +4.5 at Golden State Warriors",
     "result": "W"
   },
   "derived_from": [
