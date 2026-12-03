@@ -1,16 +1,16 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "ed43c98313ada643",
-  "generated_at_utc": "2026-12-03T03:32:11.410677+00:00",
-  "rows": 320,
-  "record": "196 - 124",
-  "record_sha256": "ed43c98313ada643e4af35c486619b7585f0db2bad245571edd57b7d14753920",
-  "last10_sha256": "483dd3356a30e34f6aa3c0a50605a3d5182f4217b39cc1de4387233359178f0e",
-  "last10": "5-5",
+  "version": "0d84cc6e5a1cfec9",
+  "generated_at_utc": "2026-12-03T07:19:10.649617+00:00",
+  "rows": 321,
+  "record": "196 - 125",
+  "record_sha256": "0d84cc6e5a1cfec9e9eeb1ce279f63ab8f8095117a501f16f38f0c1a72f9fa45",
+  "last10_sha256": "4d4b7d52fb01294d93afad89a4d42ee629c099cdc23db77b9acd79fcbbcb1aed",
+  "last10": "4-6",
   "newest": {
-    "date": "12-01-26",
-    "bet": "NBA Utah Jazz +4.5 at Golden State Warriors",
-    "result": "W"
+    "date": "12-02-26",
+    "bet": "NHL Winnipeg Jets ML +102 at Utah Mammoth",
+    "result": "L"
   },
   "derived_from": [
     "public_track_record.json",
