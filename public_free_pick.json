@@ -6,15 +6,15 @@
   "free_pick": null,
   "evaluation_status": "PARTIAL_DATA",
   "evaluation_coverage": {
-    "eligible_games": 75,
-    "evaluated_games": 62,
-    "unevaluated_games": 13,
+    "eligible_games": 39,
+    "evaluated_games": 32,
+    "unevaluated_games": 7,
     "unevaluated_by_sport": {
-      "NCAAB": 13
+      "NCAAB": 7
     },
     "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 13
+      "ODDS_UNAVAILABLE": 7
     },
-    "started_games_excluded": 10
+    "started_games_excluded": 46
   }
 }
