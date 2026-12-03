@@ -4798,5 +4798,20 @@
     "stake_units": null,
     "stake_provenance": null,
     "sport_source": "SHEET_LEAGUE_PREFIX"
+  },
+  {
+    "date": "12-02-26",
+    "bet": "NHL Winnipeg Jets ML +102 at Utah Mammoth",
+    "result": "L",
+    "all_time_record": "196 - 125",
+    "publication_id": null,
+    "price": null,
+    "profit_units": null,
+    "sport": "NHL",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   }
 ]
