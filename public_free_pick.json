@@ -1,13 +1,13 @@
 {
   "date": "2026-12-02",
-  "last_updated": "04:10 PM PT",
+  "last_updated": "04:39 PM PT",
   "premium_picks_count": 2,
   "no_games_today": false,
   "free_pick": null,
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 34,
-    "evaluated_games": 30,
+    "eligible_games": 33,
+    "evaluated_games": 29,
     "unevaluated_games": 4,
     "unevaluated_by_sport": {
       "NCAAB": 4
@@ -15,6 +15,6 @@
     "unevaluated_reasons": {
       "ODDS_UNAVAILABLE": 4
     },
-    "started_games_excluded": 51
+    "started_games_excluded": 52
   }
 }
