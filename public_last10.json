@@ -1,20 +1,5 @@
 [
   {
-    "date": "11-17-26",
-    "bet": "NCAAM Indiana Hoosiers ML -126",
-    "result": "W",
-    "all_time_record": "192 - 119",
-    "publication_id": null,
-    "price": null,
-    "profit_units": null,
-    "sport": "NCAAB",
-    "provenance": "LEGACY_GOOGLE_SHEET",
-    "stars": null,
-    "stake_units": null,
-    "stake_provenance": null,
-    "sport_source": "SHEET_LEAGUE_PREFIX"
-  },
-  {
     "date": "11-18-26",
     "bet": "NCAAM Arizona Wildcats ML -166 vs Connecticut",
     "result": "W",
@@ -143,6 +128,21 @@
     "price": null,
     "profit_units": null,
     "sport": "NBA",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
+  },
+  {
+    "date": "12-02-26",
+    "bet": "NHL Winnipeg Jets ML +102 at Utah Mammoth",
+    "result": "L",
+    "all_time_record": "196 - 125",
+    "publication_id": null,
+    "price": null,
+    "profit_units": null,
+    "sport": "NHL",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
