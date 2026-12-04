@@ -4813,5 +4813,20 @@
     "stake_units": null,
     "stake_provenance": null,
     "sport_source": "SHEET_LEAGUE_PREFIX"
+  },
+  {
+    "date": "12-03-26",
+    "bet": "NFL Kansas City Chiefs ML -108 at Los Angeles Rams",
+    "result": "W",
+    "all_time_record": "197 - 125",
+    "publication_id": null,
+    "price": null,
+    "profit_units": null,
+    "sport": "NFL",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   }
 ]
