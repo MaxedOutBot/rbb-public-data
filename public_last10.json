@@ -1,20 +1,5 @@
 [
   {
-    "date": "11-18-26",
-    "bet": "NCAAM Arizona Wildcats ML -166 vs Connecticut",
-    "result": "W",
-    "all_time_record": "193 - 119",
-    "publication_id": "OWN-20261118-ARIZ-UCONN-ML-166",
-    "price": null,
-    "profit_units": null,
-    "sport": "NCAAB",
-    "provenance": "LEGACY_GOOGLE_SHEET",
-    "stars": null,
-    "stake_units": null,
-    "stake_provenance": null,
-    "sport_source": "SHEET_LEAGUE_PREFIX"
-  },
-  {
     "date": "11-19-26",
     "bet": "NCAAF Temple Owls ML -142 vs Rice",
     "result": "L",
@@ -143,6 +128,21 @@
     "price": null,
     "profit_units": null,
     "sport": "NHL",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
+  },
+  {
+    "date": "12-03-26",
+    "bet": "NFL Kansas City Chiefs ML -108 at Los Angeles Rams",
+    "result": "W",
+    "all_time_record": "197 - 125",
+    "publication_id": null,
+    "price": null,
+    "profit_units": null,
+    "sport": "NFL",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
