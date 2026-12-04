@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "last_updated": "December 04, 2026 02:33 AM PT",
+  "last_updated": "December 04, 2026 03:09 AM PT",
   "premium_picks_count": 0,
   "no_games_today": false,
   "free_pick": null,
@@ -13,8 +13,7 @@
       "NCAAB": 5
     },
     "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 4,
-      "AWAITING_RELEASE_WINDOW": 1
+      "ODDS_UNAVAILABLE": 5
     },
     "started_games_excluded": 0
   }
