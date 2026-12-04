@@ -1,16 +1,16 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "0d84cc6e5a1cfec9",
-  "generated_at_utc": "2026-12-04T03:14:21.343936+00:00",
-  "rows": 321,
-  "record": "196 - 125",
-  "record_sha256": "0d84cc6e5a1cfec9e9eeb1ce279f63ab8f8095117a501f16f38f0c1a72f9fa45",
-  "last10_sha256": "4d4b7d52fb01294d93afad89a4d42ee629c099cdc23db77b9acd79fcbbcb1aed",
+  "version": "7eafdaee212e4dbe",
+  "generated_at_utc": "2026-12-04T05:02:15.419728+00:00",
+  "rows": 322,
+  "record": "197 - 125",
+  "record_sha256": "7eafdaee212e4dbee413c715e48087e5ad24522fcfdda7b87e9c0000337be93c",
+  "last10_sha256": "4ee21af330c0556e4171178b2f94bc6936d56ae59cb87435335b2e04ce5bd04b",
   "last10": "4-6",
   "newest": {
-    "date": "12-02-26",
-    "bet": "NHL Winnipeg Jets ML +102 at Utah Mammoth",
-    "result": "L"
+    "date": "12-03-26",
+    "bet": "NFL Kansas City Chiefs ML -108 at Los Angeles Rams",
+    "result": "W"
   },
   "derived_from": [
     "public_track_record.json",
