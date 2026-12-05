@@ -1,16 +1,16 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "62282db072c56248",
-  "generated_at_utc": "2026-12-05T20:30:16.309088+00:00",
-  "rows": 323,
-  "record": "197 - 126",
-  "record_sha256": "62282db072c56248dbeacec9905906f24bbe73eb9dbff363412fef9b556cb3e2",
-  "last10_sha256": "fc8b16029634453ce6bd119a7cd253cdc69ec72c81be083f9767489c7d6b3a4b",
-  "last10": "4-6",
+  "version": "fef3f5e4e8f52154",
+  "generated_at_utc": "2026-12-05T21:02:29.998839+00:00",
+  "rows": 324,
+  "record": "198 - 126",
+  "record_sha256": "fef3f5e4e8f52154d7ec90eafdf41b49711243cb059ad03e12760fdbe4960f3a",
+  "last10_sha256": "3383431ab002443406ec806cd88ababf02879d69f581db210194f07c12031b0d",
+  "last10": "5-5",
   "newest": {
-    "date": "12-04-26",
-    "bet": "NCAAF New Mexico -9.5 vs North Dakota State",
-    "result": "L"
+    "date": "12-05-26",
+    "bet": "NHL Boston Bruins -162",
+    "result": "W"
   },
   "derived_from": [
     "public_track_record.json",
