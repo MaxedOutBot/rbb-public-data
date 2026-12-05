@@ -1,16 +1,36 @@
 {
-  "date": "2026-12-04",
-  "last_updated": "December 04, 2026 07:44 PM PT",
-  "premium_picks_count": 0,
-  "no_games_today": true,
-  "free_pick": null,
-  "evaluation_status": "NO_REMAINING_GAMES",
+  "date": "2026-12-05",
+  "last_updated": "09:30 AM PT",
+  "premium_picks_count": 4,
+  "no_games_today": false,
+  "publication_receipt_id": "bb74d7208fce2e5b",
+  "free_pick": {
+    "game": "Detroit Red Wings @ Boston Bruins",
+    "bet": "Boston Bruins ML",
+    "tracker_label": "NHL Boston Bruins -162",
+    "bet_type": "ML",
+    "odds": "-162",
+    "stars": null,
+    "units_display": "0.5 Unit",
+    "customer_reasons": [
+      "This side has a meaningful situational advantage",
+      "A team-strength comparison favors this side"
+    ],
+    "commence_time": "2026-12-05T18:00Z",
+    "_featured": null,
+    "result": null
+  },
+  "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 0,
-    "evaluated_games": 0,
-    "unevaluated_games": 0,
-    "unevaluated_by_sport": {},
-    "unevaluated_reasons": {},
-    "started_games_excluded": 32
+    "eligible_games": 131,
+    "evaluated_games": 65,
+    "unevaluated_games": 66,
+    "unevaluated_by_sport": {
+      "NCAAB": 66
+    },
+    "unevaluated_reasons": {
+      "ODDS_UNAVAILABLE": 66
+    },
+    "started_games_excluded": 9
   }
 }
