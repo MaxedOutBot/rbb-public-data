@@ -18,20 +18,20 @@
     ],
     "commence_time": "2026-12-05T18:00Z",
     "_featured": null,
-    "result": "W",
+    "result": null,
     "actionable": false,
     "historical_note": "Preserved as originally published; not a current recommendation."
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
     "eligible_games": 59,
-    "evaluated_games": 38,
-    "unevaluated_games": 21,
+    "evaluated_games": 53,
+    "unevaluated_games": 6,
     "unevaluated_by_sport": {
-      "NCAAB": 21
+      "NCAAB": 6
     },
     "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 21
+      "ODDS_UNAVAILABLE": 6
     },
     "started_games_excluded": 81
   }
