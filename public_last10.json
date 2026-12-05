@@ -1,20 +1,5 @@
 [
   {
-    "date": "11-21-26",
-    "bet": "NCAAF UNLV Rebels -6.5 at San Jose State",
-    "result": "L",
-    "all_time_record": "193 - 121",
-    "publication_id": "OWN-20261121-UNLV-SJSU-SP-6.5",
-    "price": null,
-    "profit_units": null,
-    "sport": "NCAAF",
-    "provenance": "LEGACY_GOOGLE_SHEET",
-    "stars": null,
-    "stake_units": null,
-    "stake_provenance": null,
-    "sport_source": "SHEET_LEAGUE_PREFIX"
-  },
-  {
     "date": "11-22-26",
     "bet": "NCAAM Canisius -152",
     "result": "L",
@@ -148,5 +133,20 @@
     "stake_units": null,
     "stake_provenance": null,
     "sport_source": "SHEET_LEAGUE_PREFIX"
+  },
+  {
+    "date": "12-05-26",
+    "bet": "NHL Boston Bruins -162",
+    "result": "W",
+    "all_time_record": "198 - 126",
+    "publication_id": "d5a5b0d333e0f38a9feb",
+    "price": "-162",
+    "profit_units": 0.30864197530864196,
+    "sport": "NHL",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": 3,
+    "stake_units": 0.5,
+    "stake_provenance": "PUBLICATION_EVENT:RESERVE_FALLBACK_CAP",
+    "sport_source": "PUBLICATION_EVENT"
   }
 ]
