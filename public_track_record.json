@@ -4828,5 +4828,20 @@
     "stake_units": null,
     "stake_provenance": null,
     "sport_source": "SHEET_LEAGUE_PREFIX"
+  },
+  {
+    "date": "12-04-26",
+    "bet": "NCAAF New Mexico -9.5 vs North Dakota State",
+    "result": "L",
+    "all_time_record": "197 - 126",
+    "publication_id": null,
+    "price": null,
+    "profit_units": null,
+    "sport": "NCAAF",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   }
 ]
