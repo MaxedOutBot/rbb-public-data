@@ -18,5 +18,7 @@
       "AWAITING_RELEASE_WINDOW": 1
     },
     "started_games_excluded": 18
-  }
+  },
+  "card_purchasable": false,
+  "card_ids": []
 }
