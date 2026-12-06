@@ -15,10 +15,8 @@
     },
     "unevaluated_reasons": {
       "ODDS_UNAVAILABLE": 4,
-      "AWAITING_RELEASE_WINDOW": 1
+      "EVALUATION_MISSING": 1
     },
     "started_games_excluded": 30
-  },
-  "card_purchasable": false,
-  "card_ids": []
+  }
 }
