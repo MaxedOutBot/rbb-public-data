@@ -1,6 +1,9 @@
 {
-  "active": false,
+  "active": true,
   "date": "12-06-26",
-  "pick": "",
-  "status": "SIGNALS_PENDING"
+  "pick": "NBA Orlando Magic ML -104 at Cleveland Cavaliers",
+  "reasons": [
+    "Orlando has won three straight and seven of its last 10 games.",
+    "Orlando has nine road wins, while Cleveland is missing Evan Mobley."
+  ]
 }
