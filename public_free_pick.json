@@ -5,17 +5,13 @@
   "no_games_today": false,
   "publication_receipt_id": "191ae5e4e26ae415",
   "free_pick": null,
-  "evaluation_status": "PARTIAL_DATA",
+  "evaluation_status": "COMPLETE_NO_QUALIFIERS",
   "evaluation_coverage": {
-    "eligible_games": 14,
-    "evaluated_games": 13,
-    "unevaluated_games": 1,
-    "unevaluated_by_sport": {
-      "NCAAB": 1
-    },
-    "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 1
-    },
-    "started_games_excluded": 52
+    "eligible_games": 11,
+    "evaluated_games": 11,
+    "unevaluated_games": 0,
+    "unevaluated_by_sport": {},
+    "unevaluated_reasons": {},
+    "started_games_excluded": 55
   }
 }
