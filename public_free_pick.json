@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "last_updated": "06:04 PM PT",
+  "last_updated": "07:05 PM PT",
   "premium_picks_count": 4,
   "no_games_today": false,
   "publication_receipt_id": "bb74d7208fce2e5b",
@@ -28,7 +28,5 @@
     "unevaluated_by_sport": {},
     "unevaluated_reasons": {},
     "started_games_excluded": 139
-  },
-  "card_purchasable": false,
-  "card_ids": []
+  }
 }
