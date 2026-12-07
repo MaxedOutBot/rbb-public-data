@@ -7,13 +7,13 @@
   "evaluation_status": "PARTIAL_DATA",
   "evaluation_coverage": {
     "eligible_games": 29,
-    "evaluated_games": 21,
-    "unevaluated_games": 8,
+    "evaluated_games": 22,
+    "unevaluated_games": 7,
     "unevaluated_by_sport": {
-      "NCAAB": 8
+      "NCAAB": 7
     },
     "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 8
+      "ODDS_UNAVAILABLE": 7
     },
     "started_games_excluded": 0
   }
