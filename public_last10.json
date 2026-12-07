@@ -1,20 +1,5 @@
 [
   {
-    "date": "11-22-26",
-    "bet": "NCAAM Canisius -152",
-    "result": "L",
-    "all_time_record": "193 - 122",
-    "publication_id": "fe89b46d598567a0a489",
-    "price": "-152",
-    "profit_units": null,
-    "sport": "NCAAB",
-    "provenance": "LEGACY_GOOGLE_SHEET",
-    "stars": null,
-    "stake_units": null,
-    "stake_provenance": null,
-    "sport_source": "PUBLICATION_EVENT"
-  },
-  {
     "date": "11-23-26",
     "bet": "NCAAM UC San Diego ML -132",
     "result": "L",
@@ -148,5 +133,20 @@
     "stake_units": 0.5,
     "stake_provenance": "PUBLICATION_EVENT:RESERVE_FALLBACK_CAP",
     "sport_source": "PUBLICATION_EVENT"
+  },
+  {
+    "date": "12-06-26",
+    "bet": "NBA Orlando Magic ML -104 at Cleveland Cavaliers",
+    "result": "W",
+    "all_time_record": "199 - 126",
+    "publication_id": null,
+    "price": null,
+    "profit_units": null,
+    "sport": "NBA",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   }
 ]
