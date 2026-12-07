@@ -4858,5 +4858,20 @@
     "stake_units": 0.5,
     "stake_provenance": "PUBLICATION_EVENT:RESERVE_FALLBACK_CAP",
     "sport_source": "PUBLICATION_EVENT"
+  },
+  {
+    "date": "12-06-26",
+    "bet": "NBA Orlando Magic ML -104 at Cleveland Cavaliers",
+    "result": "W",
+    "all_time_record": "199 - 126",
+    "publication_id": null,
+    "price": null,
+    "profit_units": null,
+    "sport": "NBA",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   }
 ]
