@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "last_updated": "December 07, 2026 12:06 AM PT",
+  "last_updated": "December 07, 2026 01:58 AM PT",
   "premium_picks_count": 0,
   "no_games_today": false,
   "free_pick": null,
@@ -16,7 +16,5 @@
       "ODDS_UNAVAILABLE": 8
     },
     "started_games_excluded": 0
-  },
-  "card_purchasable": false,
-  "card_ids": []
+  }
 }
