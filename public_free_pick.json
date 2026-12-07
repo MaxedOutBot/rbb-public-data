@@ -5,15 +5,13 @@
   "no_games_today": false,
   "publication_receipt_id": "191ae5e4e26ae415",
   "free_pick": null,
-  "evaluation_status": "COMPLETE_NO_QUALIFIERS",
+  "evaluation_status": "NO_REMAINING_GAMES",
   "evaluation_coverage": {
-    "eligible_games": 1,
-    "evaluated_games": 1,
+    "eligible_games": 0,
+    "evaluated_games": 0,
     "unevaluated_games": 0,
     "unevaluated_by_sport": {},
     "unevaluated_reasons": {},
-    "started_games_excluded": 65
-  },
-  "card_purchasable": false,
-  "card_ids": []
+    "started_games_excluded": 66
+  }
 }
