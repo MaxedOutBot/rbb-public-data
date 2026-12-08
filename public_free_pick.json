@@ -12,5 +12,7 @@
     "unevaluated_by_sport": {},
     "unevaluated_reasons": {},
     "started_games_excluded": 29
-  }
+  },
+  "card_purchasable": false,
+  "card_ids": []
 }
