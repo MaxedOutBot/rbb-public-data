@@ -4873,5 +4873,20 @@
     "stake_units": null,
     "stake_provenance": null,
     "sport_source": "SHEET_LEAGUE_PREFIX"
+  },
+  {
+    "date": "12-07-26",
+    "bet": "NFL Dallas Cowboys +6.5 at Seattle Seahawks",
+    "result": "L",
+    "all_time_record": "199 - 127",
+    "publication_id": "OWN-20261207-DAL-SEA-SP-6.5",
+    "price": null,
+    "profit_units": null,
+    "sport": "NFL",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   }
 ]
