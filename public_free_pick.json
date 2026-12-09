@@ -6,17 +6,13 @@
   "publication_receipt_id": "880fb040a44b9804",
   "canonical_receipt_id": "1db30b452627d9e700f94e9e7b8f842b",
   "free_pick": null,
-  "evaluation_status": "PARTIAL_DATA",
+  "evaluation_status": "NO_REMAINING_GAMES",
   "evaluation_coverage": {
-    "eligible_games": 6,
-    "evaluated_games": 4,
-    "unevaluated_games": 2,
-    "unevaluated_by_sport": {
-      "NCAAB": 2
-    },
-    "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 2
-    },
-    "started_games_excluded": 62
+    "eligible_games": 0,
+    "evaluated_games": 0,
+    "unevaluated_games": 0,
+    "unevaluated_by_sport": {},
+    "unevaluated_reasons": {},
+    "started_games_excluded": 68
   }
 }
