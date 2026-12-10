@@ -4888,5 +4888,20 @@
     "stake_units": null,
     "stake_provenance": null,
     "sport_source": "SHEET_LEAGUE_PREFIX"
+  },
+  {
+    "date": "12-08-26",
+    "bet": "NCAAM Bradley Braves -1 vs Green Bay Phoenix",
+    "result": "L",
+    "all_time_record": "199 - 128",
+    "publication_id": null,
+    "price": null,
+    "profit_units": null,
+    "sport": "NCAAB",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
   }
 ]
