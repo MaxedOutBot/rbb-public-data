@@ -1,18 +1,37 @@
 {
-  "date": "2026-12-08",
-  "last_updated": "01:49 PM PT",
-  "premium_picks_count": 0,
+  "date": "2026-12-10",
+  "last_updated": "08:49 AM PT",
+  "premium_picks_count": 4,
   "no_games_today": false,
-  "publication_receipt_id": "880fb040a44b9804",
-  "canonical_receipt_id": "1db30b452627d9e700f94e9e7b8f842b",
-  "free_pick": null,
-  "evaluation_status": "NO_REMAINING_GAMES",
+  "publication_receipt_id": "8122d779bc63c78d",
+  "canonical_receipt_id": "d15b6751c90d2b1238a9b0cb5ecd509e",
+  "free_pick": {
+    "game": "Cleveland Cavaliers @ Miami Heat",
+    "bet": "Miami Heat ML",
+    "tracker_label": "NBA Miami Heat -118",
+    "bet_type": "ML",
+    "odds": "-118",
+    "stars": null,
+    "units_display": "0.5 Unit",
+    "customer_reasons": [
+      "This team's recent performance compares favorably with its opponent's",
+      "Player availability favors this matchup."
+    ],
+    "commence_time": "2026-12-11T00:30Z",
+    "_featured": null,
+    "result": null
+  },
+  "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 0,
-    "evaluated_games": 0,
-    "unevaluated_games": 0,
-    "unevaluated_by_sport": {},
-    "unevaluated_reasons": {},
-    "started_games_excluded": 68
+    "eligible_games": 44,
+    "evaluated_games": 36,
+    "unevaluated_games": 8,
+    "unevaluated_by_sport": {
+      "NCAAB": 8
+    },
+    "unevaluated_reasons": {
+      "ODDS_UNAVAILABLE": 8
+    },
+    "started_games_excluded": 0
   }
 }
