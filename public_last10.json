@@ -1,20 +1,5 @@
 [
   {
-    "date": "11-24-26",
-    "bet": "NCAAM Samford +430",
-    "result": "W",
-    "all_time_record": "194 - 123",
-    "publication_id": "ef598c92290d4fcd96fe",
-    "price": "430",
-    "profit_units": null,
-    "sport": "NCAAB",
-    "provenance": "LEGACY_GOOGLE_SHEET",
-    "stars": null,
-    "stake_units": null,
-    "stake_provenance": null,
-    "sport_source": "PUBLICATION_EVENT"
-  },
-  {
     "date": "11-28-26",
     "bet": "NCAAF Fresno State -1.5",
     "result": "L",
@@ -143,6 +128,21 @@
     "price": null,
     "profit_units": null,
     "sport": "NFL",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": null,
+    "stake_units": null,
+    "stake_provenance": null,
+    "sport_source": "SHEET_LEAGUE_PREFIX"
+  },
+  {
+    "date": "12-08-26",
+    "bet": "NCAAM Bradley Braves -1 vs Green Bay Phoenix",
+    "result": "L",
+    "all_time_record": "199 - 128",
+    "publication_id": null,
+    "price": null,
+    "profit_units": null,
+    "sport": "NCAAB",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
