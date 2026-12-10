@@ -1,15 +1,15 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "8e06ee9f2ff816a4",
-  "generated_at_utc": "2026-12-09T23:32:33.849882+00:00",
-  "rows": 326,
-  "record": "199 - 127",
-  "record_sha256": "8e06ee9f2ff816a4819f0d442f323c0c70aa5047e581b6393efb50e169f4d887",
-  "last10_sha256": "e3be57a3354b802a314526adb46716837133207904b76a33f5087fa4058a0e80",
-  "last10": "6-4",
+  "version": "5a99bbc8174b7532",
+  "generated_at_utc": "2026-12-10T02:33:16.747383+00:00",
+  "rows": 327,
+  "record": "199 - 128",
+  "record_sha256": "5a99bbc8174b75324fca8c5214ecadfd46c855ac7da19e58624df279d347f6ca",
+  "last10_sha256": "cd2ab84044f90fe287640f9c005ed2f671d18939743a805e5fc346aad5ae8f97",
+  "last10": "5-5",
   "newest": {
-    "date": "12-07-26",
-    "bet": "NFL Dallas Cowboys +6.5 at Seattle Seahawks",
+    "date": "12-08-26",
+    "bet": "NCAAM Bradley Braves -1 vs Green Bay Phoenix",
     "result": "L"
   },
   "derived_from": [
