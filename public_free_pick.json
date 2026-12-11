@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "last_updated": "06:04 PM PT",
+  "last_updated": "07:04 PM PT",
   "premium_picks_count": 4,
   "no_games_today": false,
   "publication_receipt_id": "cb543003ab199aab",
@@ -23,11 +23,11 @@
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 5,
-    "evaluated_games": 5,
+    "eligible_games": 1,
+    "evaluated_games": 1,
     "unevaluated_games": 0,
     "unevaluated_by_sport": {},
     "unevaluated_reasons": {},
-    "started_games_excluded": 39
+    "started_games_excluded": 43
   }
 }
