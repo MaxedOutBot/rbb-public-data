@@ -1,16 +1,16 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "5a99bbc8174b7532",
-  "generated_at_utc": "2026-12-11T02:32:17.331989+00:00",
-  "rows": 327,
-  "record": "199 - 128",
-  "record_sha256": "5a99bbc8174b75324fca8c5214ecadfd46c855ac7da19e58624df279d347f6ca",
-  "last10_sha256": "cd2ab84044f90fe287640f9c005ed2f671d18939743a805e5fc346aad5ae8f97",
-  "last10": "5-5",
+  "version": "79d57b75892fbb37",
+  "generated_at_utc": "2026-12-11T03:23:45.541319+00:00",
+  "rows": 328,
+  "record": "200 - 128",
+  "record_sha256": "79d57b75892fbb370b38ae0e4cf9ec1da70bea30cb6d1533cb8fb84765b31015",
+  "last10_sha256": "299704e5ae367c48cb9ac778a2991ecddb0ad0ff20c83460207d8dc2be4027e7",
+  "last10": "6-4",
   "newest": {
-    "date": "12-08-26",
-    "bet": "NCAAM Bradley Braves -1 vs Green Bay Phoenix",
-    "result": "L"
+    "date": "12-10-26",
+    "bet": "NBA Miami Heat -118",
+    "result": "W"
   },
   "derived_from": [
     "public_track_record.json",
