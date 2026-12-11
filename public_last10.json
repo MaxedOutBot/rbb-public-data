@@ -1,20 +1,5 @@
 [
   {
-    "date": "11-28-26",
-    "bet": "NCAAF Fresno State -1.5",
-    "result": "L",
-    "all_time_record": "194 - 124",
-    "publication_id": null,
-    "price": null,
-    "profit_units": null,
-    "sport": "NCAAF",
-    "provenance": "LEGACY_GOOGLE_SHEET",
-    "stars": null,
-    "stake_units": null,
-    "stake_provenance": null,
-    "sport_source": "SHEET_LEAGUE_PREFIX"
-  },
-  {
     "date": "11-30-26",
     "bet": "NFL Carolina Panthers ML +160",
     "result": "W",
@@ -148,5 +133,20 @@
     "stake_units": null,
     "stake_provenance": null,
     "sport_source": "SHEET_LEAGUE_PREFIX"
+  },
+  {
+    "date": "12-10-26",
+    "bet": "NBA Miami Heat -118",
+    "result": "W",
+    "all_time_record": "200 - 128",
+    "publication_id": "1104d33d33a32b3cd8ce",
+    "price": "-118",
+    "profit_units": 0.423728813559322,
+    "sport": "NBA",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": 1,
+    "stake_units": 0.5,
+    "stake_provenance": "PUBLICATION_EVENT:RESERVE_FALLBACK_CAP",
+    "sport_source": "PUBLICATION_EVENT"
   }
 ]
