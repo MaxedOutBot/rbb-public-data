@@ -1,20 +1,35 @@
 {
-  "date": "2026-12-11",
-  "last_updated": "December 11, 2026 12:12 AM PT",
-  "premium_picks_count": 0,
+  "date": "2026-12-10",
+  "last_updated": "07:04 PM PT",
+  "premium_picks_count": 4,
   "no_games_today": false,
-  "free_pick": null,
-  "evaluation_status": "PARTIAL_DATA",
+  "publication_receipt_id": "cb543003ab199aab",
+  "canonical_receipt_id": "be4c3fbde26748fd2bad486915bc2c55",
+  "free_pick": {
+    "game": "Minnesota Vikings @ New England Patriots",
+    "bet": "Minnesota Vikings -4.5",
+    "tracker_label": "NFL Minnesota Vikings -4.5",
+    "bet_type": "SPREAD",
+    "odds": "-120",
+    "stars": null,
+    "units_display": "0.5 Unit",
+    "customer_reasons": [
+      "Minnesota Vikings has won 3 of its last 5 games.",
+      "Minnesota Vikings is averaging a +1.0 scoring margin over its last 5 games."
+    ],
+    "commence_time": "2026-12-11T01:15Z",
+    "_featured": null,
+    "result": null,
+    "actionable": false,
+    "historical_note": "Preserved as originally published; not a current recommendation."
+  },
+  "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 22,
-    "evaluated_games": 17,
-    "unevaluated_games": 5,
-    "unevaluated_by_sport": {
-      "NCAAB": 5
-    },
-    "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 5
-    },
-    "started_games_excluded": 0
+    "eligible_games": 0,
+    "evaluated_games": 0,
+    "unevaluated_games": 0,
+    "unevaluated_by_sport": {},
+    "unevaluated_reasons": {},
+    "started_games_excluded": 44
   }
 }
