@@ -1,10 +1,27 @@
 {
   "date": "2026-12-11",
-  "last_updated": "December 11, 2026 03:40 AM PT",
-  "premium_picks_count": 0,
+  "last_updated": "08:34 AM PT",
+  "premium_picks_count": 4,
   "no_games_today": false,
-  "free_pick": null,
-  "evaluation_status": "PARTIAL_DATA",
+  "publication_receipt_id": "cf86b912d43a81f5",
+  "canonical_receipt_id": "a6186e9c2e316ab78e2bc8fe5a13b5b7",
+  "free_pick": {
+    "game": "San Antonio Spurs @ Boston Celtics",
+    "bet": "Boston Celtics +2.5",
+    "tracker_label": "NBA Boston Celtics +2.5",
+    "bet_type": "SPREAD",
+    "odds": "-118",
+    "stars": null,
+    "units_display": "0.5 Unit",
+    "customer_reasons": [
+      "Player availability favors this matchup.",
+      "A team-strength comparison favors this side"
+    ],
+    "commence_time": "2026-12-12T01:00Z",
+    "_featured": null,
+    "result": null
+  },
+  "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
     "eligible_games": 22,
     "evaluated_games": 18,
