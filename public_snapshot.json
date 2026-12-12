@@ -1,16 +1,16 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "0985100bae49dc15",
-  "generated_at_utc": "2026-12-12T23:03:02.532338+00:00",
-  "rows": 329,
-  "record": "201 - 128",
-  "record_sha256": "0985100bae49dc1505fa1fa314ddbb2424b9e8c8c6e7f6a6394723b4cb33f2a4",
-  "last10_sha256": "b3f72616f37de6fc891b8c444daa1fef6d5c79000e90ae0a3e8c2d81dcc64ae3",
-  "last10": "6-4",
+  "version": "53995a96c5e7ead0",
+  "generated_at_utc": "2026-12-12T23:46:10.777167+00:00",
+  "rows": 330,
+  "record": "201 - 129",
+  "record_sha256": "53995a96c5e7ead07afccb3459dbdd1612f8739c45c35c6eaf88b48d617d3870",
+  "last10_sha256": "973a32269ac7a4fdcf2d2e745c299f85920739e2d75c1fab901db7ca259cf752",
+  "last10": "5-5",
   "newest": {
-    "date": "12-11-26",
-    "bet": "NBA Boston Celtics +2.5",
-    "result": "W"
+    "date": "12-12-26",
+    "bet": "NHL Winnipeg Jets +1.5",
+    "result": "L"
   },
   "derived_from": [
     "public_track_record.json",
