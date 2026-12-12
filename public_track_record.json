@@ -6230,5 +6230,24 @@
     "std_stake_units": 1.0,
     "std_profit_units": 0.847457627118644,
     "sport_source": "PUBLICATION_EVENT"
+  },
+  {
+    "date": "12-11-26",
+    "bet": "NBA Boston Celtics +2.5",
+    "result": "W",
+    "all_time_record": "201 - 128",
+    "publication_id": "2175eb16a71984b10449",
+    "price": "-118",
+    "profit_units": 0.423728813559322,
+    "sport": "NBA",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": 1,
+    "stake_units": 0.5,
+    "stake_provenance": "PUBLICATION_EVENT:RESERVE_FALLBACK_CAP",
+    "price_source": "RECORDED_AT_PUBLICATION",
+    "stake_basis": "ORIGINAL_ASSIGNED_STAKE",
+    "std_stake_units": 1.0,
+    "std_profit_units": 0.847457627118644,
+    "sport_source": "PUBLICATION_EVENT"
   }
 ]
