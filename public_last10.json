@@ -5,13 +5,17 @@
     "result": "W",
     "all_time_record": "195 - 124",
     "publication_id": null,
-    "price": null,
+    "price": 160,
     "profit_units": null,
     "sport": "NFL",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
     "stake_provenance": null,
+    "price_source": "LEGACY_SHEET_DESCRIPTION",
+    "stake_basis": "STANDARDIZED_HISTORICAL_1U_NOT_ORIGINAL_CONFIDENCE",
+    "std_stake_units": 1.0,
+    "std_profit_units": 1.6,
     "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
@@ -27,6 +31,10 @@
     "stars": null,
     "stake_units": null,
     "stake_provenance": null,
+    "price_source": null,
+    "stake_basis": "STANDARDIZED_HISTORICAL_1U_NOT_ORIGINAL_CONFIDENCE",
+    "std_stake_units": 1.0,
+    "std_profit_units": null,
     "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
@@ -35,13 +43,17 @@
     "result": "L",
     "all_time_record": "196 - 125",
     "publication_id": null,
-    "price": null,
+    "price": 102,
     "profit_units": null,
     "sport": "NHL",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
     "stake_provenance": null,
+    "price_source": "LEGACY_SHEET_DESCRIPTION",
+    "stake_basis": "STANDARDIZED_HISTORICAL_1U_NOT_ORIGINAL_CONFIDENCE",
+    "std_stake_units": 1.0,
+    "std_profit_units": -1.0,
     "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
@@ -50,13 +62,17 @@
     "result": "W",
     "all_time_record": "197 - 125",
     "publication_id": null,
-    "price": null,
+    "price": -108,
     "profit_units": null,
     "sport": "NFL",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
     "stake_provenance": null,
+    "price_source": "LEGACY_SHEET_DESCRIPTION",
+    "stake_basis": "STANDARDIZED_HISTORICAL_1U_NOT_ORIGINAL_CONFIDENCE",
+    "std_stake_units": 1.0,
+    "std_profit_units": 0.9259259259259259,
     "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
@@ -72,6 +88,10 @@
     "stars": null,
     "stake_units": null,
     "stake_provenance": null,
+    "price_source": null,
+    "stake_basis": "STANDARDIZED_HISTORICAL_1U_NOT_ORIGINAL_CONFIDENCE",
+    "std_stake_units": 1.0,
+    "std_profit_units": -1.0,
     "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
@@ -87,6 +107,10 @@
     "stars": 3,
     "stake_units": 0.5,
     "stake_provenance": "PUBLICATION_EVENT:RESERVE_FALLBACK_CAP",
+    "price_source": "RECORDED_AT_PUBLICATION",
+    "stake_basis": "ORIGINAL_ASSIGNED_STAKE",
+    "std_stake_units": 1.0,
+    "std_profit_units": 0.6172839506172839,
     "sport_source": "PUBLICATION_EVENT"
   },
   {
@@ -95,13 +119,17 @@
     "result": "W",
     "all_time_record": "199 - 126",
     "publication_id": null,
-    "price": null,
+    "price": -104,
     "profit_units": null,
     "sport": "NBA",
     "provenance": "LEGACY_GOOGLE_SHEET",
     "stars": null,
     "stake_units": null,
     "stake_provenance": null,
+    "price_source": "LEGACY_SHEET_DESCRIPTION",
+    "stake_basis": "STANDARDIZED_HISTORICAL_1U_NOT_ORIGINAL_CONFIDENCE",
+    "std_stake_units": 1.0,
+    "std_profit_units": 0.9615384615384616,
     "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
@@ -117,6 +145,10 @@
     "stars": null,
     "stake_units": null,
     "stake_provenance": null,
+    "price_source": null,
+    "stake_basis": "STANDARDIZED_HISTORICAL_1U_NOT_ORIGINAL_CONFIDENCE",
+    "std_stake_units": 1.0,
+    "std_profit_units": -1.0,
     "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
@@ -132,6 +164,10 @@
     "stars": null,
     "stake_units": null,
     "stake_provenance": null,
+    "price_source": null,
+    "stake_basis": "STANDARDIZED_HISTORICAL_1U_NOT_ORIGINAL_CONFIDENCE",
+    "std_stake_units": 1.0,
+    "std_profit_units": -1.0,
     "sport_source": "SHEET_LEAGUE_PREFIX"
   },
   {
@@ -147,6 +183,10 @@
     "stars": 1,
     "stake_units": 0.5,
     "stake_provenance": "PUBLICATION_EVENT:RESERVE_FALLBACK_CAP",
+    "price_source": "RECORDED_AT_PUBLICATION",
+    "stake_basis": "ORIGINAL_ASSIGNED_STAKE",
+    "std_stake_units": 1.0,
+    "std_profit_units": 0.847457627118644,
     "sport_source": "PUBLICATION_EVENT"
   }
 ]
