@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "last_updated": "05:04 PM PT",
+  "last_updated": "06:34 PM PT",
   "premium_picks_count": 4,
   "no_games_today": false,
   "publication_receipt_id": "cf86b912d43a81f5",
@@ -23,17 +23,11 @@
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 5,
-    "evaluated_games": 4,
-    "unevaluated_games": 1,
-    "unevaluated_by_sport": {
-      "NCAAB": 1
-    },
-    "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 1
-    },
-    "started_games_excluded": 17
-  },
-  "card_purchasable": false,
-  "card_ids": []
+    "eligible_games": 3,
+    "evaluated_games": 3,
+    "unevaluated_games": 0,
+    "unevaluated_by_sport": {},
+    "unevaluated_reasons": {},
+    "started_games_excluded": 19
+  }
 }
