@@ -19,12 +19,12 @@
     ],
     "commence_time": "2026-12-12T20:30Z",
     "_featured": null,
-    "result": null
+    "result": "L"
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 44,
-    "evaluated_games": 35,
+    "eligible_games": 41,
+    "evaluated_games": 32,
     "unevaluated_games": 9,
     "unevaluated_by_sport": {
       "NCAAB": 9
@@ -32,6 +32,6 @@
     "unevaluated_reasons": {
       "ODDS_UNAVAILABLE": 9
     },
-    "started_games_excluded": 80
+    "started_games_excluded": 83
   }
 }
