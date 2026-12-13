@@ -1,33 +1,37 @@
 {
-  "date": "2026-12-12",
-  "last_updated": "06:04 PM PT",
+  "date": "2026-12-13",
+  "last_updated": "11:05 AM PT",
   "premium_picks_count": 4,
   "no_games_today": false,
-  "publication_receipt_id": "d4052d806cb3b710",
-  "canonical_receipt_id": "d1a466ce1b786f70161dad51fa36f7eb",
+  "publication_receipt_id": "ded872c4a36e15c0",
+  "canonical_receipt_id": "4011b758e401301c80e0f790cd1e5744",
   "free_pick": {
-    "game": "Winnipeg Jets @ Minnesota Wild",
-    "bet": "Winnipeg Jets +1.5",
-    "tracker_label": "NHL Winnipeg Jets +1.5",
+    "game": "Houston Rockets @ Chicago Bulls",
+    "bet": "Houston Rockets -10.5",
+    "tracker_label": "NBA Houston Rockets -10.5",
     "bet_type": "SPREAD",
-    "odds": "-144",
+    "odds": "-110",
     "stars": null,
     "units_display": "0.5 Unit",
     "customer_reasons": [
       "Player availability favors this matchup.",
       "A team-strength comparison favors this side"
     ],
-    "commence_time": "2026-12-12T20:30Z",
+    "commence_time": "2026-12-13T23:00Z",
     "_featured": null,
-    "result": "L"
+    "result": null
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 0,
-    "evaluated_games": 0,
-    "unevaluated_games": 0,
-    "unevaluated_by_sport": {},
-    "unevaluated_reasons": {},
-    "started_games_excluded": 124
+    "eligible_games": 37,
+    "evaluated_games": 29,
+    "unevaluated_games": 8,
+    "unevaluated_by_sport": {
+      "NCAAB": 8
+    },
+    "unevaluated_reasons": {
+      "ODDS_UNAVAILABLE": 8
+    },
+    "started_games_excluded": 22
   }
 }
