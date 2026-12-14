@@ -1,15 +1,15 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "4f8723cce851ecc8",
-  "generated_at_utc": "2026-12-14T01:02:28.626260+00:00",
-  "rows": 331,
-  "record": "201 - 130",
-  "record_sha256": "4f8723cce851ecc8fbb3abe6ffa3ab6762f05168354515717bcfa98a066ed0eb",
-  "last10_sha256": "61dab2d583dd0b50924acd6ce270a11de0b68078c374cf11ea360f30873eada3",
-  "last10": "5-5",
+  "version": "c2c52d1241276468",
+  "generated_at_utc": "2026-12-14T01:23:13.601181+00:00",
+  "rows": 332,
+  "record": "201 - 131",
+  "record_sha256": "c2c52d12412764684a07129738d8caeee74c1ed0c773506b76b645b4cadef67c",
+  "last10_sha256": "3071ca009c8ddd3f681d103a57309282904216faca341d3be00e40d06bbc0df6",
+  "last10": "4-6",
   "newest": {
-    "date": "12-12-26",
-    "bet": "NHL Winnipeg Jets +1.5",
+    "date": "12-13-26",
+    "bet": "NBA Houston Rockets -10.5",
     "result": "L"
   },
   "derived_from": [
