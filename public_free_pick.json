@@ -1,33 +1,37 @@
 {
-  "date": "2026-12-13",
-  "last_updated": "05:24 PM PT",
+  "date": "2026-12-14",
+  "last_updated": "08:35 AM PT",
   "premium_picks_count": 4,
   "no_games_today": false,
-  "publication_receipt_id": "ded872c4a36e15c0",
-  "canonical_receipt_id": "4011b758e401301c80e0f790cd1e5744",
+  "publication_receipt_id": "e41aaf68aabcf218",
+  "canonical_receipt_id": "33dce971c3d6cece6ba9f290cd2e2ea2",
   "free_pick": {
-    "game": "Houston Rockets @ Chicago Bulls",
-    "bet": "Houston Rockets -10.5",
-    "tracker_label": "NBA Houston Rockets -10.5",
+    "game": "New York Knicks @ Houston Rockets",
+    "bet": "Houston Rockets -4.5",
+    "tracker_label": "NBA Houston Rockets -4.5",
     "bet_type": "SPREAD",
-    "odds": "-110",
+    "odds": "-104",
     "stars": null,
     "units_display": "0.5 Unit",
     "customer_reasons": [
-      "Player availability favors this matchup.",
-      "A team-strength comparison favors this side"
+      "This team's recent performance compares favorably with its opponent's",
+      "Player availability favors this matchup."
     ],
-    "commence_time": "2026-12-13T23:00Z",
+    "commence_time": "2026-12-15T01:30Z",
     "_featured": null,
-    "result": "L"
+    "result": null
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 0,
-    "evaluated_games": 0,
-    "unevaluated_games": 0,
-    "unevaluated_by_sport": {},
-    "unevaluated_reasons": {},
-    "started_games_excluded": 59
+    "eligible_games": 32,
+    "evaluated_games": 27,
+    "unevaluated_games": 5,
+    "unevaluated_by_sport": {
+      "NCAAB": 5
+    },
+    "unevaluated_reasons": {
+      "ODDS_UNAVAILABLE": 5
+    },
+    "started_games_excluded": 1
   }
 }
