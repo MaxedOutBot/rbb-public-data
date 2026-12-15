@@ -30,8 +30,8 @@
       "NCAAB": 12
     },
     "unevaluated_reasons": {
-      "EVALUATION_MISSING": 2,
-      "ODDS_UNAVAILABLE": 10
+      "ODDS_UNAVAILABLE": 11,
+      "EVALUATION_MISSING": 1
     },
     "started_games_excluded": 8
   }
