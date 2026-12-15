@@ -1,33 +1,21 @@
 {
-  "date": "2026-12-14",
-  "last_updated": "08:35 AM PT",
-  "premium_picks_count": 4,
+  "date": "2026-12-15",
+  "last_updated": "December 15, 2026 04:58 AM PT",
+  "premium_picks_count": 0,
   "no_games_today": false,
-  "publication_receipt_id": "e41aaf68aabcf218",
-  "canonical_receipt_id": "33dce971c3d6cece6ba9f290cd2e2ea2",
-  "free_pick": {
-    "game": "New York Knicks @ Houston Rockets",
-    "bet": "Houston Rockets -4.5",
-    "tracker_label": "NBA Houston Rockets -4.5",
-    "bet_type": "SPREAD",
-    "odds": "-104",
-    "stars": null,
-    "units_display": "0.5 Unit",
-    "customer_reasons": [
-      "This team's recent performance compares favorably with its opponent's",
-      "Player availability favors this matchup."
-    ],
-    "commence_time": "2026-12-15T01:30Z",
-    "_featured": null,
-    "result": "L"
-  },
-  "evaluation_status": "PICKS_PUBLISHED",
+  "free_pick": null,
+  "evaluation_status": "PARTIAL_DATA",
   "evaluation_coverage": {
-    "eligible_games": 0,
-    "evaluated_games": 0,
-    "unevaluated_games": 0,
-    "unevaluated_by_sport": {},
-    "unevaluated_reasons": {},
-    "started_games_excluded": 33
+    "eligible_games": 58,
+    "evaluated_games": 40,
+    "unevaluated_games": 18,
+    "unevaluated_by_sport": {
+      "NCAAB": 18
+    },
+    "unevaluated_reasons": {
+      "ODDS_UNAVAILABLE": 16,
+      "AWAITING_RELEASE_WINDOW": 2
+    },
+    "started_games_excluded": 0
   }
 }
