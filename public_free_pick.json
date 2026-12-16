@@ -1,19 +1,36 @@
 {
   "date": "2026-12-16",
-  "last_updated": "December 16, 2026 01:57 AM PT",
-  "premium_picks_count": 0,
+  "last_updated": "08:35 AM PT",
+  "premium_picks_count": 4,
   "no_games_today": false,
-  "free_pick": null,
-  "evaluation_status": "PARTIAL_DATA",
+  "publication_receipt_id": "35811c04cfcac1f4",
+  "canonical_receipt_id": "843e1c62f6d5e0b872e1ff876215bac7",
+  "free_pick": {
+    "game": "Winthrop Eagles @ North Texas Mean Green",
+    "bet": "North Texas Mean Green -13.5",
+    "tracker_label": "NCAAM North Texas Mean Green -13.5",
+    "bet_type": "SPREAD",
+    "odds": "-110",
+    "stars": null,
+    "units_display": "0.5 Unit",
+    "customer_reasons": [
+      "North Texas Mean Green has won 3 of its last 5 games.",
+      "North Texas Mean Green is averaging a +5.2 scoring margin over its last 5 games."
+    ],
+    "commence_time": "2026-12-17T01:00:00Z",
+    "_featured": null,
+    "result": null
+  },
+  "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
     "eligible_games": 70,
-    "evaluated_games": 58,
-    "unevaluated_games": 12,
+    "evaluated_games": 59,
+    "unevaluated_games": 11,
     "unevaluated_by_sport": {
-      "NCAAB": 12
+      "NCAAB": 11
     },
     "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 12
+      "ODDS_UNAVAILABLE": 11
     },
     "started_games_excluded": 0
   }
