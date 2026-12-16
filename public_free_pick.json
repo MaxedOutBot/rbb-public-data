@@ -33,5 +33,7 @@
       "ODDS_UNAVAILABLE": 10
     },
     "started_games_excluded": 6
-  }
+  },
+  "card_purchasable": false,
+  "card_ids": []
 }
