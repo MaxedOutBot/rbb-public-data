@@ -23,17 +23,15 @@
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 70,
+    "eligible_games": 67,
     "evaluated_games": 59,
-    "unevaluated_games": 11,
+    "unevaluated_games": 8,
     "unevaluated_by_sport": {
-      "NCAAB": 11
+      "NCAAB": 8
     },
     "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 11
+      "ODDS_UNAVAILABLE": 8
     },
-    "started_games_excluded": 0
-  },
-  "card_purchasable": false,
-  "card_ids": []
+    "started_games_excluded": 3
+  }
 }
