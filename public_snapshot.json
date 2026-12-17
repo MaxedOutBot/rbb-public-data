@@ -1,15 +1,15 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "d595282ff2713b6f",
-  "generated_at_utc": "2026-12-17T03:15:46.070312+00:00",
-  "rows": 334,
-  "record": "201 - 133",
-  "record_sha256": "d595282ff2713b6f0c06c68b72e99060d44beed7abddf2186286c9266b274608",
-  "last10_sha256": "88e713ba2c9761d1ea25b86b4f045cbfbbf4fd23f692e42d6bb6c744ce9b343f",
-  "last10": "3-7",
+  "version": "1b9e1bdc6cbfcb55",
+  "generated_at_utc": "2026-12-17T03:33:29.931762+00:00",
+  "rows": 335,
+  "record": "201 - 134",
+  "record_sha256": "1b9e1bdc6cbfcb5598dc4e3621b103fb7ed4a9da5c2183fa4540ab12e34d81f1",
+  "last10_sha256": "a81c8dcc3beec3fb604eb56aaef2d826a0012d9364528e420fb6224dd9874d9e",
+  "last10": "2-8",
   "newest": {
-    "date": "12-15-26",
-    "bet": "NHL Florida Panthers -115",
+    "date": "12-16-26",
+    "bet": "NCAAM North Texas Mean Green -13.5",
     "result": "L"
   },
   "derived_from": [
