@@ -6344,5 +6344,24 @@
     "std_stake_units": 1.0,
     "std_profit_units": -1.0,
     "sport_source": "PUBLICATION_EVENT"
+  },
+  {
+    "date": "12-16-26",
+    "bet": "NCAAM North Texas Mean Green -13.5",
+    "result": "L",
+    "all_time_record": "201 - 134",
+    "publication_id": "820bf39b23ab621f9bce",
+    "price": "-110",
+    "profit_units": -0.5,
+    "sport": "NCAAB",
+    "provenance": "LEGACY_GOOGLE_SHEET",
+    "stars": 1,
+    "stake_units": 0.5,
+    "stake_provenance": "PUBLICATION_EVENT:RESERVE_FALLBACK_CAP",
+    "price_source": "RECORDED_AT_PUBLICATION",
+    "stake_basis": "ORIGINAL_ASSIGNED_STAKE",
+    "std_stake_units": 1.0,
+    "std_profit_units": -1.0,
+    "sport_source": "PUBLICATION_EVENT"
   }
 ]
