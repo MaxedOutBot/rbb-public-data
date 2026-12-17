@@ -1,33 +1,37 @@
 {
-  "date": "2026-12-16",
-  "last_updated": "07:05 PM PT",
+  "date": "2026-12-17",
+  "last_updated": "12:11 PM PT",
   "premium_picks_count": 4,
   "no_games_today": false,
-  "publication_receipt_id": "35811c04cfcac1f4",
-  "canonical_receipt_id": "843e1c62f6d5e0b872e1ff876215bac7",
+  "publication_receipt_id": "3f4f3e8b2e0365a5",
+  "canonical_receipt_id": "0e7c8efede5d80a8ad7bb7f54dc3e845",
   "free_pick": {
-    "game": "Winthrop Eagles @ North Texas Mean Green",
-    "bet": "North Texas Mean Green -13.5",
-    "tracker_label": "NCAAM North Texas Mean Green -13.5",
+    "game": "Carolina Hurricanes @ Utah Mammoth",
+    "bet": "Carolina Hurricanes -1.5",
+    "tracker_label": "NHL Carolina Hurricanes -1.5",
     "bet_type": "SPREAD",
-    "odds": "-110",
+    "odds": "128",
     "stars": null,
     "units_display": "0.5 Unit",
     "customer_reasons": [
-      "North Texas Mean Green has won 3 of its last 5 games.",
-      "North Texas Mean Green is averaging a +5.2 scoring margin over its last 5 games."
+      "This team's recent performance compares favorably with its opponent's",
+      "Carolina Hurricanes has won 5 of its last 5 games."
     ],
-    "commence_time": "2026-12-17T01:00:00Z",
+    "commence_time": "2026-12-18T02:00Z",
     "_featured": null,
     "result": null
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 0,
-    "evaluated_games": 0,
-    "unevaluated_games": 0,
-    "unevaluated_by_sport": {},
-    "unevaluated_reasons": {},
-    "started_games_excluded": 70
+    "eligible_games": 29,
+    "evaluated_games": 25,
+    "unevaluated_games": 4,
+    "unevaluated_by_sport": {
+      "NCAAB": 4
+    },
+    "unevaluated_reasons": {
+      "ODDS_UNAVAILABLE": 4
+    },
+    "started_games_excluded": 1
   }
 }
