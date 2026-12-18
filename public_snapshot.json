@@ -1,15 +1,15 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "1b9e1bdc6cbfcb55",
-  "generated_at_utc": "2026-12-18T04:33:06.900176+00:00",
-  "rows": 335,
-  "record": "201 - 134",
-  "record_sha256": "1b9e1bdc6cbfcb5598dc4e3621b103fb7ed4a9da5c2183fa4540ab12e34d81f1",
-  "last10_sha256": "a81c8dcc3beec3fb604eb56aaef2d826a0012d9364528e420fb6224dd9874d9e",
+  "version": "5a6b7305ec805aea",
+  "generated_at_utc": "2026-12-18T05:04:02.203687+00:00",
+  "rows": 336,
+  "record": "201 - 135",
+  "record_sha256": "5a6b7305ec805aead273e4e22827801239136106dccd7d91291a7526ec6a241a",
+  "last10_sha256": "4b260356ef0740ef3d69cb07222c267083b726b7f160d6673f1c865ad55150d5",
   "last10": "2-8",
   "newest": {
-    "date": "12-16-26",
-    "bet": "NCAAM North Texas Mean Green -13.5",
+    "date": "12-17-26",
+    "bet": "NHL Carolina Hurricanes -1.5",
     "result": "L"
   },
   "derived_from": [
