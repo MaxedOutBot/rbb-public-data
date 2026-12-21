@@ -23,13 +23,11 @@
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 9,
-    "evaluated_games": 9,
+    "eligible_games": 8,
+    "evaluated_games": 8,
     "unevaluated_games": 0,
     "unevaluated_by_sport": {},
     "unevaluated_reasons": {},
-    "started_games_excluded": 59
-  },
-  "card_purchasable": false,
-  "card_ids": []
+    "started_games_excluded": 60
+  }
 }
