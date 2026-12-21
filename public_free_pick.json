@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-17",
-  "last_updated": "06:04 PM PT",
+  "date": "2026-12-20",
+  "last_updated": "04:00 PM PT",
   "premium_picks_count": 4,
   "no_games_today": false,
-  "publication_receipt_id": "3f4f3e8b2e0365a5",
-  "canonical_receipt_id": "0e7c8efede5d80a8ad7bb7f54dc3e845",
+  "publication_receipt_id": "d625f5c5c2de3973",
+  "canonical_receipt_id": "e28c798063c2f2cd10f1eab79fead9a3",
   "free_pick": {
-    "game": "Carolina Hurricanes @ Utah Mammoth",
-    "bet": "Carolina Hurricanes -1.5",
-    "tracker_label": "NHL Carolina Hurricanes -1.5",
+    "game": "San Antonio Spurs @ New Orleans Pelicans",
+    "bet": "San Antonio Spurs -10.5",
+    "tracker_label": "NBA San Antonio Spurs -10.5",
     "bet_type": "SPREAD",
-    "odds": "128",
+    "odds": "-106",
     "stars": null,
-    "units_display": "0.5 Unit",
+    "units_display": "0.5 Units",
     "customer_reasons": [
       "This team's recent performance compares favorably with its opponent's",
-      "Carolina Hurricanes has won 5 of its last 5 games."
+      "San Antonio Spurs has won 3 of its last 5 games."
     ],
-    "commence_time": "2026-12-18T02:00Z",
+    "commence_time": "2026-12-21T00:10:00Z",
     "_featured": null,
-    "result": "L"
+    "result": null
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 0,
-    "evaluated_games": 0,
+    "eligible_games": 9,
+    "evaluated_games": 9,
     "unevaluated_games": 0,
     "unevaluated_by_sport": {},
     "unevaluated_reasons": {},
-    "started_games_excluded": 30
+    "started_games_excluded": 59
   }
 }
