@@ -6,13 +6,13 @@
   "publication_receipt_id": "7f8497f5cf47b60b",
   "canonical_receipt_id": "163047671be1003d5e592ed200a598b4",
   "free_pick": null,
-  "evaluation_status": "COMPLETE_NO_QUALIFIERS",
+  "evaluation_status": "NO_REMAINING_GAMES",
   "evaluation_coverage": {
-    "eligible_games": 1,
-    "evaluated_games": 1,
+    "eligible_games": 0,
+    "evaluated_games": 0,
     "unevaluated_games": 0,
     "unevaluated_by_sport": {},
     "unevaluated_reasons": {},
-    "started_games_excluded": 103
+    "started_games_excluded": 104
   }
 }
