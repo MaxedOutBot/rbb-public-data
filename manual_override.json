@@ -1,9 +1,6 @@
 {
-  "active": true,
-  "date": "12-09-26",
-  "pick": "NCAAM Maryland Terrapins +3.5 vs Michigan State Spartans",
-  "reasons": [
-    "Maryland has home-court advantage in Michigan State's first Big Ten road game.",
-    "Maryland enters off a road win at Ohio State."
-  ]
+  "active": false,
+  "date": "12-22-26",
+  "pick": "",
+  "status": "SIGNALS_PENDING"
 }
