@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "last_updated": "12:07 PM PT",
+  "last_updated": "01:21 PM PT",
   "premium_picks_count": 0,
   "no_games_today": false,
   "publication_receipt_id": "4e69fec60b29d433",
@@ -18,7 +18,5 @@
       "ODDS_UNAVAILABLE": 1
     },
     "started_games_excluded": 5
-  },
-  "card_purchasable": false,
-  "card_ids": []
+  }
 }
