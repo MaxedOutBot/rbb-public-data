@@ -1,6 +1,9 @@
 {
-  "active": false,
-  "date": "12-22-26",
-  "pick": "",
-  "status": "SIGNALS_PENDING"
+  "active": true,
+  "date": "12-23-26",
+  "pick": "NCAAM Oregon State Beavers ML -150 vs Santa Clara Broncos",
+  "reasons": [
+    "Oregon State\u2019s strong season-long performance supports this matchup.",
+    "Pregame market activity has strengthened toward Oregon State."
+  ]
 }
