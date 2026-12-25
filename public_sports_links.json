@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "links": {
+    "news/mlb": {
+      "status": "VERIFIED",
+      "url": "https://www.espn.com/mlb"
+    },
+    "news/nba": {
+      "status": "VERIFIED",
+      "url": "https://www.espn.com/nba"
+    },
+    "news/nfl": {
+      "status": "VERIFIED",
+      "url": "https://www.espn.com/nfl"
+    },
+    "news/nhl": {
+      "status": "VERIFIED",
+      "url": "https://www.espn.com/nhl"
+    },
+    "odds/college-football": {
+      "status": "VERIFIED",
+      "url": "https://www.espn.com/college-football/odds"
+    },
+    "odds/mens-college-basketball": {
+      "status": "VERIFIED",
+      "url": "https://www.espn.com/mens-college-basketball/odds"
+    },
+    "odds/mlb": {
+      "status": "VERIFIED",
+      "url": "https://www.espn.com/mlb/odds"
+    },
+    "odds/nba": {
+      "status": "VERIFIED",
+      "url": "https://www.espn.com/nba/odds"
+    },
+    "odds/nfl": {
+      "status": "VERIFIED",
+      "url": "https://www.espn.com/nfl/odds"
+    },
+    "odds/nhl": {
+      "status": "VERIFIED",
+      "url": "https://www.espn.com/nhl/odds"
+    },
+    "odds/wnba": {
+      "status": "VERIFIED",
+      "url": "https://www.espn.com/wnba/odds"
+    }
+  }
+}
