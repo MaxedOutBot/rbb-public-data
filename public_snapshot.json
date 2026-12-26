@@ -1,15 +1,15 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "b4303eb9dff19599",
-  "generated_at_utc": "2026-12-26T05:55:19.179351+00:00",
-  "rows": 338,
-  "record": "203 - 135",
-  "record_sha256": "b4303eb9dff1959990dc0ce0092ed89f6e2bd272b58142acdcb033f714108dbd",
-  "last10_sha256": "28a5a99af0ecce3b7d0a728bf439b163235c6463509851df71a901e98ffce8c7",
+  "version": "9bdafce5c5c4d75e",
+  "generated_at_utc": "2026-12-26T13:05:38.038825+00:00",
+  "rows": 339,
+  "record": "204 - 135",
+  "record_sha256": "9bdafce5c5c4d75e3d8f2cba7780c0fe2b71642dcfe4627998981a8bf0ae1de9",
+  "last10_sha256": "1dd3122caac94d16e8b263cded744fe52764c0b70671fdcfb90af40dd8d3636f",
   "last10": "4-6",
   "newest": {
-    "date": "12-22-26",
-    "bet": "NBA Dallas Mavericks ML -153 at Golden State WARRIORS",
+    "date": "12-25-26",
+    "bet": "NBA Denver Nuggets -154",
     "result": "W"
   },
   "derived_from": [
