@@ -8,18 +8,18 @@
   "free_pick": null,
   "evaluation_status": "PARTIAL_DATA",
   "evaluation_coverage": {
-    "eligible_games": 37,
-    "evaluated_games": 21,
-    "unevaluated_games": 16,
+    "eligible_games": 32,
+    "evaluated_games": 19,
+    "unevaluated_games": 13,
     "unevaluated_by_sport": {
-      "NCAAB": 15,
+      "NCAAB": 12,
       "NHL": 1
     },
     "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 15,
+      "ODDS_UNAVAILABLE": 12,
       "AWAITING_RELEASE_WINDOW": 1
     },
-    "started_games_excluded": 13
+    "started_games_excluded": 18
   },
   "card_purchasable": false,
   "card_ids": []
