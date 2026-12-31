@@ -1,24 +1,23 @@
 {
-  "date": "2026-12-28",
-  "last_updated": "03:44 PM PT",
+  "date": "2026-12-30",
+  "last_updated": "05:38 PM PT",
   "premium_picks_count": 0,
   "no_games_today": false,
-  "publication_receipt_id": "3edd2c7ad4518528",
-  "canonical_receipt_id": "d7d3f1ccb04a1cc60fb8e41ed7a18472",
+  "publication_receipt_id": "75e60660b4d43444",
+  "canonical_receipt_id": "dc1718a6f26c8800c2e60121bc83e853",
   "free_pick": null,
   "evaluation_status": "PARTIAL_DATA",
   "evaluation_coverage": {
-    "eligible_games": 16,
-    "evaluated_games": 10,
-    "unevaluated_games": 6,
+    "eligible_games": 5,
+    "evaluated_games": 4,
+    "unevaluated_games": 1,
     "unevaluated_by_sport": {
-      "NHL": 1,
-      "NCAAB": 5
+      "NCAAB": 1
     },
     "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 6
+      "ODDS_UNAVAILABLE": 1
     },
-    "started_games_excluded": 34
+    "started_games_excluded": 60
   },
   "card_purchasable": false,
   "card_ids": []
