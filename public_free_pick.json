@@ -1,19 +1,40 @@
 {
-  "date": "2026-12-30",
-  "last_updated": "06:13 PM PT",
-  "premium_picks_count": 0,
+  "date": "2026-12-31",
+  "last_updated": "09:29 AM PT",
+  "premium_picks_count": 2,
   "no_games_today": false,
-  "publication_receipt_id": "75e60660b4d43444",
-  "canonical_receipt_id": "dc1718a6f26c8800c2e60121bc83e853",
-  "free_pick": null,
-  "evaluation_status": "NO_REMAINING_GAMES",
+  "publication_receipt_id": "6ed2aaae24f3309f",
+  "canonical_receipt_id": "9405b33b7aa2167475621aa1b434e7fb",
+  "free_pick": {
+    "game": "Washington Capitals @ Columbus Blue Jackets",
+    "bet": "Washington Capitals -1.5",
+    "tracker_label": "NHL Washington Capitals -1.5",
+    "bet_type": "SPREAD",
+    "odds": "205",
+    "stars": null,
+    "units_display": "0.5 Unit",
+    "customer_reasons": [
+      "A favorable shift appears in the recorded pricing.",
+      "Recent form separates this team from its opponent."
+    ],
+    "commence_time": "2026-12-31T19:00Z",
+    "_featured": null,
+    "result": null
+  },
+  "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 0,
-    "evaluated_games": 0,
-    "unevaluated_games": 0,
-    "unevaluated_by_sport": {},
-    "unevaluated_reasons": {},
-    "started_games_excluded": 65
+    "eligible_games": 68,
+    "evaluated_games": 45,
+    "unevaluated_games": 23,
+    "unevaluated_by_sport": {
+      "NBA": 9,
+      "NCAAB": 14
+    },
+    "unevaluated_reasons": {
+      "ODDS_UNAVAILABLE": 22,
+      "AWAITING_RELEASE_WINDOW": 1
+    },
+    "started_games_excluded": 1
   },
   "card_purchasable": false,
   "card_ids": []
