@@ -23,18 +23,19 @@
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 68,
-    "evaluated_games": 45,
-    "unevaluated_games": 23,
+    "eligible_games": 46,
+    "evaluated_games": 29,
+    "unevaluated_games": 17,
     "unevaluated_by_sport": {
-      "NBA": 9,
-      "NCAAB": 14
+      "NBA": 8,
+      "NCAAB": 9
     },
     "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 22,
-      "AWAITING_RELEASE_WINDOW": 1
+      "ODDS_UNAVAILABLE": 11,
+      "EVALUATION_MISSING": 1,
+      "AWAITING_RELEASE_WINDOW": 5
     },
-    "started_games_excluded": 1
+    "started_games_excluded": 23
   },
   "card_purchasable": false,
   "card_ids": []
