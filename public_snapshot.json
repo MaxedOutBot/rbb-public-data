@@ -1,16 +1,16 @@
 {
   "schema": "RBB_PUBLIC_SNAPSHOT_V1",
-  "version": "bc134ee28ea73645",
-  "generated_at_utc": "2026-12-31T19:54:27.774432+00:00",
-  "rows": 340,
-  "record": "204 - 136",
-  "record_sha256": "bc134ee28ea73645857e69f3fc62d05dd11acf1b51c921228ad0de5bc412eeef",
-  "last10_sha256": "c891abeb7c3c3774fc89a56b14916774c0dbb97beb48ff0f3a4d1af8420561b4",
-  "last10": "3-7",
+  "version": "805c2febf0061aeb",
+  "generated_at_utc": "2026-12-31T20:35:23.151052+00:00",
+  "rows": 341,
+  "record": "205 - 136",
+  "record_sha256": "805c2febf0061aeba82023ad72669a2b17fe0ed8b1c9960f779b263c85c1f139",
+  "last10_sha256": "778a368a9c6771bbc58ba11583e93d48ea8e4233df5c565804984ced4153e059",
+  "last10": "4-6",
   "newest": {
-    "date": "12-29-26",
-    "bet": "NBA Houston Rockets ML -116 at Los Angeles Lakers",
-    "result": "L"
+    "date": "12-31-26",
+    "bet": "NCAAF Nebraska Cornhuskers ML -104 vs Florida Gators",
+    "result": "W"
   },
   "derived_from": [
     "public_track_record.json",
