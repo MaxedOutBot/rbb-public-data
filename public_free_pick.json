@@ -32,8 +32,8 @@
     },
     "unevaluated_reasons": {
       "ODDS_UNAVAILABLE": 11,
-      "EVALUATION_MISSING": 1,
-      "AWAITING_RELEASE_WINDOW": 5
+      "EVALUATION_MISSING": 4,
+      "AWAITING_RELEASE_WINDOW": 2
     },
     "started_games_excluded": 23
   },
