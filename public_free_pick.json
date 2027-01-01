@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "last_updated": "02:05 PM PT",
+  "last_updated": "02:32 PM PT",
   "premium_picks_count": 2,
   "no_games_today": false,
   "publication_receipt_id": "3a86d0f3c1c3b895",
@@ -19,7 +19,7 @@
     ],
     "commence_time": "2027-01-01T19:00Z",
     "_featured": null,
-    "result": null
+    "result": "L"
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
