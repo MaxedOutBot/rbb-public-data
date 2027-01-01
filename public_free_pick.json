@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "last_updated": "12:26 PM PT",
+  "last_updated": "01:00 PM PT",
   "premium_picks_count": 2,
   "no_games_today": false,
   "publication_receipt_id": "3a86d0f3c1c3b895",
@@ -23,18 +23,16 @@
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 17,
-    "evaluated_games": 8,
-    "unevaluated_games": 9,
+    "eligible_games": 11,
+    "evaluated_games": 5,
+    "unevaluated_games": 6,
     "unevaluated_by_sport": {
-      "NHL": 2,
-      "NCAAB": 1,
       "NBA": 6
     },
     "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 9
+      "ODDS_UNAVAILABLE": 6
     },
-    "started_games_excluded": 10
+    "started_games_excluded": 16
   },
   "card_purchasable": false,
   "card_ids": []
