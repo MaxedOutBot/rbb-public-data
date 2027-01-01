@@ -23,8 +23,8 @@
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 8,
-    "evaluated_games": 3,
+    "eligible_games": 7,
+    "evaluated_games": 2,
     "unevaluated_games": 5,
     "unevaluated_by_sport": {
       "NBA": 5
@@ -32,7 +32,7 @@
     "unevaluated_reasons": {
       "ODDS_UNAVAILABLE": 5
     },
-    "started_games_excluded": 19
+    "started_games_excluded": 20
   },
   "card_purchasable": false,
   "card_ids": []
