@@ -1,38 +1,40 @@
 {
-  "date": "2026-12-31",
-  "last_updated": "09:29 AM PT",
+  "date": "2027-01-01",
+  "last_updated": "10:35 AM PT",
   "premium_picks_count": 2,
   "no_games_today": false,
-  "publication_receipt_id": "6ed2aaae24f3309f",
-  "canonical_receipt_id": "9405b33b7aa2167475621aa1b434e7fb",
+  "publication_receipt_id": "3a86d0f3c1c3b895",
+  "canonical_receipt_id": "49532d8a1eb38d72629f9ed069d9cf42",
   "free_pick": {
-    "game": "Washington Capitals @ Columbus Blue Jackets",
-    "bet": "Washington Capitals -1.5",
-    "tracker_label": "NHL Washington Capitals -1.5",
+    "game": "Florida Panthers @ Nashville Predators",
+    "bet": "Florida Panthers -1.5",
+    "tracker_label": "NHL Florida Panthers -1.5",
     "bet_type": "SPREAD",
-    "odds": "205",
+    "odds": "172",
     "stars": null,
     "units_display": "0.5 Unit",
     "customer_reasons": [
-      "A favorable shift appears in the recorded pricing.",
-      "Recent form separates this team from its opponent."
+      "The recorded pregame market has moved in this side's favor.",
+      "Florida Panthers has won 4 of its last 5 games."
     ],
-    "commence_time": "2026-12-31T19:00Z",
+    "commence_time": "2027-01-01T19:00Z",
     "_featured": null,
     "result": null
   },
   "evaluation_status": "PICKS_PUBLISHED",
   "evaluation_coverage": {
-    "eligible_games": 4,
-    "evaluated_games": 3,
-    "unevaluated_games": 1,
+    "eligible_games": 26,
+    "evaluated_games": 18,
+    "unevaluated_games": 8,
     "unevaluated_by_sport": {
-      "NBA": 1
+      "NHL": 2,
+      "NCAAB": 1,
+      "NBA": 5
     },
     "unevaluated_reasons": {
-      "ODDS_UNAVAILABLE": 1
+      "ODDS_UNAVAILABLE": 8
     },
-    "started_games_excluded": 65
+    "started_games_excluded": 1
   },
   "card_purchasable": false,
   "card_ids": []
